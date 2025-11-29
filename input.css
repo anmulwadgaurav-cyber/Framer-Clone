@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "grift", sans-serif;
+  --font-body: "inter";
+
+  --color-primary: hsl(47, 88%, 63%);
+
+ 
+}

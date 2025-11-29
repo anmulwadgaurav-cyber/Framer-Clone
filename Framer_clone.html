@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>SelfMadeWebsite</title>
+  </head>
+  <body class="md:flex md:justify-center md:flex-col h-fit">
+    <div id="container" class="md:min-w-7xl md:py-8 md:px-32 p-8">
+      <!--Navigation-1-->
+      <div id="nav-bar" class="flex gap-2 mb-4 items-center justify-between">
+        <div id="logo-text" class="flex gap-2">
+          <div id="logo">
+            <img src="/Framer_Assets/asset 257.svg" alt="framer-logo" />
+          </div>
+          <h2 class="font-body font-black">Framer</h2>
+        </div>
+        <div id="options" class="hidden md:flex">
+          <ul class="font-body text-[15px] flex gap-4">
+            <li
+              class="text-gray-500 font-medium cursor-pointer hover:text-black"
+            >
+              Products
+            </li>
+            <li
+              class="text-gray-500 font-medium cursor-pointer hover:text-black"
+            >
+              Teams
+            </li>
+            <li
+              class="text-black cu font-medium cursor-pointer hover:text-black"
+            >
+              Resources
+            </li>
+            <li
+              class="text-gray-500 font-medium cursor-pointer hover:text-black"
+            >
+              Community
+            </li>
+            <li
+              class="text-gray-500 font-medium cursor-pointer hover:text-black"
+            >
+              Help
+            </li>
+            <li
+              class="text-gray-500 font-medium cursor-pointer hover:text-black"
+            >
+              Enterprise
+            </li>
+            <li
+              class="text-gray-500 font-medium cursor-pointer hover:text-black"
+            >
+              Pricing
+            </li>
+          </ul>
+        </div>
+        <div
+          id="rounded-btn"
+          class="px-2 py-1 hidden md:flex gap-2 bg-gray-100 items-center rounded-lg cursor-pointer hover:bg-gray-200"
+        >
+          <div id="account-icon" class="h-5 w-5">
+            <img src="/Framer_Assets/asset 0.png" alt="" />
+          </div>
+          <h3 class="font-body font-medium text-[15px]">Dashboard</h3>
+        </div>
+        <div id="menu-icon" class="md:hidden">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+      <!--Line-1-->
+      <div id="line" class="bg-gray-100 h-[1px] w-full mb-4"></div>
+      <!--Navigation-2-->
+      <div id="nav-bar-2" class="flex items-center justify-between mb-4">
+        <div id="empty-div"></div>
+        <ul class="hidden font-body text-[15px] md:flex gap-4 justify-center">
+          <li class="text-gray-500 font-medium cursor-pointer hover:text-black">
+            Templates
+          </li>
+          <li class="text-gray-500 font-medium cursor-pointer hover:text-black">
+            Plugins
+          </li>
+          <li class="text-gray-500 font-medium cursor-pointer hover:text-black">
+            Components
+          </li>
+          <li class="text-gray-500 font-medium cursor-pointer hover:text-black">
+            Vectors
+          </li>
+        </ul>
+        <div id="search-dropdown" class="flex cursor-pointer gap-4">
+        <div>
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="md:hidden">
+          <i class="fa-solid fa-caret-down"></i>
+        </div>
+        </div>
+      </div>
+      <!--Line-2-->
+      <div id="line" class="bg-gray-100 h-[1px] w-full"></div>
+      <!--Hero-->
+      <div id="Hero" class="flex justify-center mt-16 mb-16 flex-col items-center gap-4">
+        <div id="hero-text" class="flex flex-col justify-center items-center gap-2">
+        <h1 class="font-display text-3xl md:text-5xl md:w-180 text-center font-bold">Website templates for designers, businesses, and personal use</h1>
+        <p class="font-body text-lg md:text-2xl text-gray-500 md:w-105 text-center leading-tight">Build a beautiful site with templates for portfolios, businesses, and more.</p>
+        </div>
+        <div id="search-btn" class="flex justify-start items-center gap-3 px-4 py-2 w-[200px] bg-gray-100 rounded-full group hover:bg-gray-200 transition">
+          <div id="search-icon-2">
+            <i class="fa-solid fa-magnifying-glass text-gray-400 group-hover:text-gray-600 transition"></i>
+          </div>
+          <div id="input" class="w-[100px]">
+            <input class="font-body text-gray-500 border-none" placeholder="Search..."></input>
+          </div>
+        </div>
+      </div>
+      <!--Categories-->
+      <div id="category-panel" class="flex items-center justify-between mb-4">
+        <h1 class="text-black text-[15px] font-bold font-body">Categories</h1>
+        <div id="see-all" class="flex items-center gap-1 group hover:text-gray-600 cursor-pointer">
+          <p class="text-gray-400  font-body text-[15px] group-hover:text-gray-600 transition">See all</p>        
+          <i class="fa-solid fa-arrow-right text-gray-400 group-hover:text-gray-600 transition"></i>
+        </div>
+      </div>
+      <!--Categories-grid-->
+      <div id="main-grid" class="grid grid-cols-2 grid-rows-2 sm:grid-cols-4 md:grid-cols-5 gap-2">
+        <div id="box-1" class="p-1 bg-gray-100 rounded-lg hover:bg-gray-200 transition cursor-pointer">
+         <div id="grid-images" class="grid grid-cols-6 rounded-sm gap-1" style="grid-auto-rows:24px">
+          <div id="img-a" class="col-span-6 row-span-6 rounded-sm bg-blue-300 hidden md:flex">
+           <img src="/Framer_Assets/asset 1.jpeg" class="h-full w-full rounded-sm" alt="">
+          </div>
+          <div id="img-a" class="col-span-3 row-span-3 rounded-sm bg-red-300">
+            <img src="/Framer_Assets/asset 2.jpeg" class="h-full w-full rounded-sm" alt="">
+          </div>
+          <div id="img-a" class="col-span-3 row-span-3 rounded-sm bg-green-300">
+            <img src="/Framer_Assets/asset 3.jpeg" class="h-full w-full rounded-sm" alt="">
+          </div>
+         </div>
+         <div id="details" class="p-3 leading-tight">
+          <h1 class="font-medium font-body">Business</h1>
+          <p class="font-body text-gray-500">2.7K</p>
+         </div>
+        </div>
+        <div id="box-2" class="p-1 bg-gray-100 rounded-lg hover:bg-gray-200 transition cursor-pointer">
+         <div id="grid-images" class="grid grid-cols-6 rounded-sm gap-1" style="grid-auto-rows:24px">
+          <div id="img-a" class="col-span-6 row-span-6 rounded-sm bg-blue-300 flex hidden md:flex">
+           <img src="/Framer_Assets/asset 4.jpeg" class="h-full w-full rounded-sm" alt="">
+          </div>
+          <div id="img-a" class="col-span-3 row-span-3 rounded-sm bg-red-300">
+            <img src="/Framer_Assets/asset 5.jpeg" class="h-full w-full rounded-sm" alt="">
+          </div>
+          <div id="img-a" class="col-span-3 row-span-3 rounded-sm bg-green-300">
+            <img src="/Framer_Assets/asset 6.jpeg" class="h-full w-full rounded-sm" alt="">
+          </div>
+         </div>
+         <div id="details" class="p-3 leading-tight">
+          <h1 class="font-medium font-body">Creative</h1>
+          <p class="font-body text-gray-500">1.6K</p>
+         </div>
+        </div>
+        <div id="box-3" class="p-1 bg-gray-100 rounded-lg hover:bg-gray-200 transition cursor-pointer">
+         <div id="grid-images" class="grid grid-cols-6 rounded-sm gap-1" style="grid-auto-rows:24px">
+          <div id="img-a" class="col-span-6 row-span-6 rounded-sm bg-blue-300 flex hidden md:flex">
+           <img src="/Framer_Assets/asset 7.jpeg" class="h-full w-full rounded-sm" alt="">
+          </div>
+          <div id="img-a" class="col-span-3 row-span-3 rounded-sm bg-red-300">
+            <img src="/Framer_Assets/asset 8.jpeg" class="h-full w-full rounded-sm" alt="">
+          </div>
+          <div id="img-a" class="col-span-3 row-span-3 rounded-sm bg-green-300">
+            <img src="/Framer_Assets/asset 9.jpeg" class="h-full w-full rounded-sm" alt="">
+          </div>
+         </div>
+         <div id="details" class="p-3 leading-tight">
+          <h1 class="font-medium font-body">Community</h1>
+          <p class="font-body text-gray-500">195</p>
+         </div>
+        </div>
+        <div id="box-4" class="p-1 bg-gray-100 rounded-lg hover:bg-gray-200 transition cursor-pointer">
+         <div id="grid-images" class="grid grid-cols-6 rounded-sm gap-1" style="grid-auto-rows:24px">
+          <div id="img-a" class="col-span-6 row-span-6 rounded-sm bg-blue-300 flex hidden md:flex">
+           <img src="/Framer_Assets/asset 10.jpeg" class="h-full w-full rounded-sm" alt="">
+          </div>
+          <div id="img-a" class="col-span-3 row-span-3 rounded-sm bg-red-300">
+            <img src="/Framer_Assets/asset 11.jpeg" class="h-full w-full rounded-sm" alt="">
+          </div>
+          <div id="img-a" class="col-span-3 row-span-3 rounded-sm bg-green-300">
+            <img src="/Framer_Assets/asset 12.jpeg" class="h-full w-full rounded-sm" alt="">
+          </div>
+         </div>
+         <div id="details" class="p-3 leading-tight">
+          <h1 class="font-medium font-body">Style</h1>
+          <p class="font-body text-gray-500">1.7K</p>
+         </div>
+        </div>
+        <div id="box-5" class="p-1 bg-gray-100 rounded-lg hover:bg-gray-200 transition cursor-pointer hidden md:block">
+         <div id="grid-images" class="grid grid-cols-6 rounded-sm gap-1" style="grid-auto-rows:24px">
+          <div id="img-a" class="col-span-6 row-span-6 rounded-sm bg-blue-300 flex hidden md:flex">
+           <img src="/Framer_Assets/asset 13.jpeg" class="h-full w-full rounded-sm" alt="">
+          </div>
+          <div id="img-a" class="col-span-3 row-span-3 rounded-sm bg-red-300">
+            <img src="/Framer_Assets/asset 14.jpeg" class="h-full w-full rounded-sm" alt="">
+          </div>
+          <div id="img-a" class="col-span-3 row-span-3 rounded-sm bg-green-300">
+            <img src="/Framer_Assets/asset 15.jpeg" class="h-full w-full rounded-sm" alt="">
+          </div>
+         </div>
+         <div id="details" class="p-3 leading-tight">
+          <h1 class="font-medium font-body">Free</h1>
+          <p class="font-body text-gray-500">1.1K</p>
+         </div>
+        </div>
+      </div>
+      <!--Showcase-->
+      <div id="Show-case-btns-fltr" class="mt-16 flex items-center justify-between sm:-translate-y-[300px] sm:mb-0 mb-8">
+        <div id="left-side-btns" class="flex gap-2">
+        <div id="pricing" class="flex justify-center gap-1 sm:gap-2 items-center px-2 py-1 sm:px-4 sm:py-2 rounded-full bg-gray-100 hover:bg-gray-200 w-fit cursor-pointer">
+          <p class="font-body text-[14px] font-bold">Pricing</p>
+          <i class="fa-solid fa-caret-down"></i>
+        </div>
+        <div id="pricing" class="hidden sm:flex justify-center gap-2 items-center px-4 py-2 rounded-full bg-gray-100 hover:bg-gray-200 w-fit cursor-pointer">
+          <p class="font-body text-[14px] font-bold">Styles</p>
+          <i class="fa-solid fa-caret-down"></i>
+        </div>
+        <div id="pricing" class="hidden sm:flex justify-center gap-2 items-center px-4 py-2 rounded-full bg-gray-100 hover:bg-gray-200 w-fit cursor-pointer">
+          <p class="font-body text-[14px] font-bold">Features</p>
+          <i class="fa-solid fa-caret-down"></i>
+        </div>
+        </div>
+        <div id="right-side-btns" class="flex gap-2">            
+          <div id="pricing" class="flex justify-center gap-1 sm:gap-2 items-center px-2 py-1 sm:px-4 sm:py-2 rounded-full bg-gray-100 hover:bg-gray-200 w-fit cursor-pointer">
+            <p class="font-body text-[14px] font-bold">Popular</p>
+            <i class="fa-solid fa-caret-down"></i>
+          </div>
+          <div id="pricing" class="flex justify-center gap-1 sm:gap-2 items-center px-2 py-1 sm:px-4 sm:py-2 rounded-full bg-gray-100 hover:bg-gray-200 w-max cursor-pointer">
+            <p class="font-body text-[14px] font-bold">Last Week</p>
+            <i class="fa-solid fa-caret-down"></i>
+          </div>
+        </div>
+        </div>
+        <!--Showcase grid-->
+        <div id="final-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-y-5 gap-x-3 sm:-translate-y-[268px]">
+          <div id="fg-1" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 16.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Trillo</h1>
+              <p class="font-body text-[15px] text-gray-500">Free</p>
+            </div>
+          </div>
+          <div id="fg-2" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 18.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Taskhub</h1>
+              <p class="font-body text-[15px] text-gray-500">$79</p>
+            </div>
+          </div>
+          <div id="fg-3" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 20.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Xtract</h1>
+              <p class="font-body text-[15px] text-gray-500">Free</p>
+            </div>
+          </div>
+          <div id="fg-4" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 22.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Sereenity</h1>
+              <p class="font-body text-[15px] text-gray-500">$49</p>
+            </div>
+          </div>
+          <div id="fg-5" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 24.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Landio</h1>
+              <p class="font-body text-[15px] text-gray-500">Free</p>
+            </div>
+          </div>
+          <div id="fg-6" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 26.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Salix</h1>
+              <p class="font-body text-[15px] text-gray-500">$79</p>
+            </div>
+          </div>
+          <div id="fg-7" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 28.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Stratex</h1>
+              <p class="font-body text-[15px] text-gray-500">Free</p>
+            </div>
+          </div>
+          <div id="fg-8" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 30.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Mubly</h1>
+              <p class="font-body text-[15px] text-gray-500">$49</p>
+            </div>
+          </div>
+          <div id="fg-9" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 32.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">LanderOS</h1>
+              <p class="font-body text-[15px] text-gray-500">Free</p>
+            </div>
+          </div>
+          <div id="fg-10" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 34.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Refined</h1>
+              <p class="font-body text-[15px] text-gray-500">$49</p>
+            </div>
+          </div>
+          <div id="fg-11" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 36.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Housemood</h1>
+              <p class="font-body text-[15px] text-gray-500">Free</p>
+            </div>
+          </div>
+          <div id="fg-12" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 38.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Flexio</h1>
+              <p class="font-body text-[15px] text-gray-500">$49</p>
+            </div>
+          </div>
+          <div id="fg-13" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 38.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Radison</h1>
+              <p class="font-body text-[15px] text-gray-500">Free</p>
+            </div>
+          </div>
+          <div id="fg-14" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 40.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">NewsFlash</h1>
+              <p class="font-body text-[15px] text-gray-500">$79</p>
+            </div>
+          </div>
+          <div id="fg-15" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 42.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Waitify</h1>
+              <p class="font-body text-[15px] text-gray-500">Free</p>
+            </div>
+          </div>
+          <div id="fg-16" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 44.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Raff</h1>
+              <p class="font-body text-[15px] text-gray-500">$49</p>
+            </div>
+          </div>
+          <div id="fg-17" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 46.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Blocks</h1>
+              <p class="font-body text-[15px] text-gray-500">Free</p>
+            </div>
+          </div>
+          <div id="fg-18" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 48.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Affogato</h1>
+              <p class="font-body text-[15px] text-gray-500">$49</p>
+            </div>
+          </div>
+          <div id="fg-19" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 50.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Artemis</h1>
+              <p class="font-body text-[15px] text-gray-500">Free</p>
+            </div>
+          </div>
+          <div id="fg-20" class="flex gap-2 flex-col cursor-pointer">
+            <img class="rounded-lg" src="/Framer_Assets/asset 38.jpeg" alt="">
+            <div id="text-1" class="flex flex-col">
+              <h1 class="font-body text-[15px] font-bold">Galao</h1>
+              <p class="font-body text-[15px] text-gray-500">$49</p>
+            </div>
+          </div>
+          
+        </div>
+        <div id="load-more" class="flex justify-center mt-8 sm:mt-0 items-center sm:-translate-y-[216px] px-2 py-1 bg-gray-100 w-fit rounded-lg hover:bg-gray-200 cursor-pointer">
+          <h1 class="font-body font-bold text-center text-[15px]">Load More</h1>
+        </div>
+      </div>
+    </div>
+    <!--Footer-->
+    <div id="footer" class="flex flex-col justify-center items-center md:-translate-y-[196px]">
+      <!--Line-3-->
+        <div id="line" class="bg-gray-100 h-[1px] w-full mb-8"></div>
+      <div id="become-framer" class="flex items-center justify-center flex-col">
+        <h1 class="font-body text-4xl font-bold text-center">Become a Framer <br> Creator today</h1>
+        <p class="font-body text-xl text-gray-500 text-center mt-2 mb-2">Sell products, make referrals, <br> and keep all your earnings.</p>
+        <div id="Learn-more" class="flex justify-center items-center cursor-pointer mb-20 bg-black rounded-full px-4 py-1 w-fit hover:bg-gray-800">
+          <h1 class="font-medium text-white">Learn More</h1>
+        </div>
+      </div>
+      <div id="final-footer" class="grid grid-cols-1 gap-8 justify-start py-8 sm:grid-cols-7 sm:gap-32 sm:mx-32 sm:justify-center sm:py-16 border-t border-gray-200">
+        <ul class="flex gap-2 flex-col w-max">
+          <li class="font-body text-[14px]">Resources</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Marketplace</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Community</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Developers</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Wallpapers</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Meetups</li>
+        </ul>
+        <ul class="flex gap-2 flex-col w-max">
+          <li class="font-body text-[14px]">Company</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Security</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Careers</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Report</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Status</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Legal</li>
+        </ul>
+        <ul class="flex gap-2 flex-col w-max">
+          <li class="font-body text-[14px]">Creators</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Program</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Payouts</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Experts</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Awards</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Events</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Brands</li>
+        </ul>
+        <ul class="flex gap-2 flex-col w-max">
+          <li class="font-body text-[14px]">Compare</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Squarespace</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Wordpress</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Unbounce</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Webflow</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Figma</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Wix</li>
+        </ul>
+        <ul class="flex gap-2 flex-col w-max">
+          <li class="font-body text-[14px]">Solutions</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Figma to HTML</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Website builder</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Portfolio maker</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Landing pages</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">UI/UX design</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">No-code</li>
+        </ul>
+        <ul class="flex gap-2 flex-col w-max">
+          <li class="font-body text-[14px]">Socials</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Instagram</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">X Twitter</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">YouTube</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">LinkedIn</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">Threads</li>
+          <li class="font-body text-[14px] text-gray-500 cursor-pointer hover:text-black">TikTok</li>
+        </ul>
+        <div id="logo-2" class="w-max">
+          <img src="/Framer_Assets/asset 257.svg" alt="">
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
